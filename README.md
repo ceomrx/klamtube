@@ -1,2 +1,2 @@
 # klamtube
-klamtube android uygulamsı için sunucu
+klamtube android uygulaması için sunucu
